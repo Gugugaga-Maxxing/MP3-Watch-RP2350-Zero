@@ -1,0 +1,301 @@
+(footprint "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR_C2830320"
+	(version 20241229)
+	(generator "cherryblossom")
+	(generator_version "1.0")
+	(descr "FS8205A (SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR), land pattern from LCSC C2830320")
+    (layer F.Cu)
+    (uuid 0ef793e0-4b78-aa01-5a17-181e005925c3)
+    (attr smd)
+    (property "Reference" "REF**"
+      (at 0 -3 0)
+      (layer F.SilkS)
+      (hide yes)
+      (uuid 65eabe80-6cf1-7821-3fcd-aec212a9e563)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" "FS8205A"
+      (at 0 3 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 2ed052c0-4a17-71a1-655e-90827f5a509d)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 4889acc0-75ad-761f-5d2e-c082300af723)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" "20V 9A 1.5W Surface Mount SOT-23-6"
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 3f096860-4d9f-a621-25b7-4b5e66f1c323)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Supplier Part Number" "C2830320"
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 494a8a5e-544d-7382-0e1a-8e9e708290be)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "MPN" "FS8205A"
+      (at 0 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (uuid 4d401f80-1cbd-407f-13c5-9e8244487d83)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text
+      reference
+      "REF**"
+      (at 0 -2.4999 0)
+      (layer F.SilkS)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -0.9 -1.5499)
+      (end 0.9 -1.5499)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start -0.9 1.5501)
+      (end 0.9 1.5501)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 1.524 1.651)
+      (end 1.5143 1.6996)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 1.5143 1.6996)
+      (end 1.4868 1.7408)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 1.4868 1.7408)
+      (end 1.4456 1.7683)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 1.4456 1.7683)
+      (end 1.397 1.778)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 1.397 1.778)
+      (end 1.3484 1.7683)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 1.3484 1.7683)
+      (end 1.3072 1.7408)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 1.3072 1.7408)
+      (end 1.2797 1.6996)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 1.2797 1.6996)
+      (end 1.27 1.651)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 1.27 1.651)
+      (end 1.2797 1.6024)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 1.2797 1.6024)
+      (end 1.3072 1.5612)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 1.3072 1.5612)
+      (end 1.3484 1.5337)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 1.3484 1.5337)
+      (end 1.397 1.524)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 1.397 1.524)
+      (end 1.4456 1.5337)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 1.4456 1.5337)
+      (end 1.4868 1.5612)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 1.4868 1.5612)
+      (end 1.5143 1.6024)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_line
+      (start 1.5143 1.6024)
+      (end 1.524 1.651)
+      (stroke
+        (width 0.15)
+        (type default)
+      )
+      (layer F.SilkS)
+    )
+    (fp_rect
+      (start -2.15 -1.79995)
+      (end 2.15 2.02795)
+      (layer F.CrtYd)
+      (stroke
+        (width 0.05)
+        (type default)
+      )
+      (fill no)
+    )
+    (pad "3" smd rect
+      (at 1.35 -0.95 0)
+      (size 1.1 0.6)
+      (layers F.Cu F.Paste F.Mask)
+      (uuid 661b9878-0254-6588-6ac4-63882ccb9e78)
+    )
+    (pad "2" smd rect
+      (at 1.35 0 0)
+      (size 1.1 0.6)
+      (layers F.Cu F.Paste F.Mask)
+      (uuid 0e790464-3e59-89dc-74d3-e7e4280159a4)
+    )
+    (pad "1" smd rect
+      (at 1.35 0.95 0)
+      (size 1.1 0.6)
+      (layers F.Cu F.Paste F.Mask)
+      (uuid 4a023f60-5f69-fd61-74d1-bb6275c6869d)
+    )
+    (pad "6" smd rect
+      (at -1.35 0.95 0)
+      (size 1.1 0.6)
+      (layers F.Cu F.Paste F.Mask)
+      (uuid 1e750342-791a-febe-10ab-00be57c4fd42)
+    )
+    (pad "5" smd rect
+      (at -1.35 0 0)
+      (size 1.1 0.6)
+      (layers F.Cu F.Paste F.Mask)
+      (uuid 17a02d00-651f-66df-4d61-5f42001dda9d)
+    )
+    (pad "4" smd rect
+      (at -1.35 -0.95 0)
+      (size 1.1 0.6)
+      (layers F.Cu F.Paste F.Mask)
+      (uuid 76cc9bc0-1c5c-5ddf-3e13-e002677be21d)
+    )
+  )
